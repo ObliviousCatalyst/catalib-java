@@ -11,3 +11,4 @@ for (let file of manifest) {
 let cmd = `javac -d ./bin ${cmdArr.join(' ')}`
 
 execSync(cmd)
+execSync("jar -cvf ./bin/catalib.jar -C ./bin .")

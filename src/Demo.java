@@ -4,6 +4,6 @@ public class Demo {
 		arr.push(5);
 		System.out.println(arr.pop().toString());
 		
-		DynamicArray<Float> arr1 = DynamicArray.templates.floatingPoint(5);
+		DynamicArray<Float> arr1 = DynamicArray.Templates.floatingPoint(5);
 	}
 }
