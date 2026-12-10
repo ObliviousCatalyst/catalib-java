@@ -10,7 +10,7 @@ public class StringInterpolator {
 		reflector = ref;
 	}
 
-	public String Process (String format) {
+	public String process (String format) {
 		Class klass = reflector.getClass();
 		StringBuilder out = new StringBuilder();
 		for (int pt = 0; pt < format.length(); pt++) {

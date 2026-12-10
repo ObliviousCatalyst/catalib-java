@@ -6,24 +6,24 @@ import java.lang.reflect.Array;
 import java.util.Arrays;
 
 public class DynamicArray <T> {
-	public static final class templates {
-		public static DynamicArray <Integer> integer (int size) {
+	public static final class Templates {
+		public static DynamicArray<Integer> integer (int size) {
 			return new DynamicArray<>(Integer.class, size);
 		}
 		
-		public static DynamicArray <Float> floatingPoint (int size) {
+		public static DynamicArray<Float> floatingPoint (int size) {
 			return new DynamicArray<>(Float.class, size);
 		}
 		
-		public static DynamicArray <Boolean> booleanObj (int size) {
+		public static DynamicArray<Boolean> booleanObj (int size) {
 			return new DynamicArray<>(Boolean.class, size);
 		}
 		
-		public static DynamicArray <String> string (int size) {
+		public static DynamicArray<String> string (int size) {
 			return new DynamicArray<>(String.class, size);
 		}
 		
-		public static DynamicArray <Character> character (int size) {
+		public static DynamicArray<Character> character (int size) {
 			return new DynamicArray<>(Character.class, size);
 		}
 	}
