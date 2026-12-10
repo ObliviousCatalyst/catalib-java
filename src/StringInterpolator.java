@@ -1,3 +1,6 @@
+// StringInterpolator.java v1.0.0
+// from catalib v1.1.0
+
 import java.lang.reflect.Field;
 import java.util.Objects;
 
